@@ -1,0 +1,3 @@
+# IMG_Compressor dependencies
+# Install with: pip install -r requirements.txt (from an activated venv)
+Pillow>=10.0.0,<13
